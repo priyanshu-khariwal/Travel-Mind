@@ -100,5 +100,5 @@ GEMINI_API_KEY=your_gemini_api_key
 
 Feel free to connect if you have any questions or feedback:
 
-- **Email:** bhatiajatin974@gmail.com
-- **LinkedIn:** [Jatin Bhatia](https://www.linkedin.com/in/jatin-bhatia-4653042aa/)
+- **Email:** priyanshukhariwal100@gmail.com
+- **LinkedIn:** [Priyanshu Khariwal](https://www.linkedin.com/in/priyanshu-khariwal-8a226237b/)
